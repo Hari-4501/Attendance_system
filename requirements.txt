@@ -1,1 +1,4 @@
-opencv
+opencv-cv2
+face_recognition
+dlib
+numpy
